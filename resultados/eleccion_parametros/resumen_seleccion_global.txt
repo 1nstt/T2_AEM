@@ -1,0 +1,79 @@
+==============================================================================================================
+REPORTE MAESTRO CONSOLIDADO: SELECCIÓN GLOBAL DE PARÁMETROS OPTIMOS DE SA
+==============================================================================================================
+
+Este archivo contiene la recomendacion automatica de la mejor configuracion encontrada para cada
+una de las instancias, basada estrictamente en el mayor beneficio obtenido (Mejor Z) en las pruebas.
+------------------------------------------------------------------------------------------------------
+
+======================================================================================
+ VEREDICTO PARA LA INSTANCIA: EASY.TXT
+======================================================================================
+ Configuracion Recomendada   : Config_4 (Determinista Lento)
+ Algoritmo Solucion Inicial  : Greedy Determinista
+ Parametros Seleccionados    : T0 = 1000.0, Tf = 0.01, alpha = 0.98, Iter por Nivel = 50
+ Desempeño Estadistico       : Mejor Z = 11847.00 | Promedio Z = 11056.00 | Desv. Std = 553.44
+ Tabla de Desempeño Comparativo de la Instancia:
+   Config     | Sol. Inicial  | Mejor Z    | Promedio Z | Desv. Std | Tiempo Prom
+   ---------------------------------------------------------------------------------
+   Config_1   | Estocastico   | 11789.00   | 11131.40   | 438.40    | 4.4000s
+   Config_2   | Estocastico   | 10406.00   | 9995.60    | 354.68    | 0.2512s
+   Config_3   | Estocastico   | 10205.00   | 9241.00    | 801.17    | 0.7483s
+   Config_4   | Determinista  | 11847.00   | 11056.00   | 553.44    | 4.3409s
+   Config_5   | Determinista  | 10596.00   | 9895.60    | 655.44    | 0.2498s
+   Config_6   | Determinista  | 10778.00   | 10373.60   | 337.53    | 0.7917s
+======================================================================================
+
+======================================================================================
+ VEREDICTO PARA LA INSTANCIA: MEDIUM1.TXT
+======================================================================================
+ Configuracion Recomendada   : Config_1 (Estocastico Lento)
+ Algoritmo Solucion Inicial  : Greedy Estocastico
+ Parametros Seleccionados    : T0 = 1000.0, Tf = 0.01, alpha = 0.98, Iter por Nivel = 50
+ Desempeño Estadistico       : Mejor Z = 10116.00 | Promedio Z = 8966.60 | Desv. Std = 806.56
+ Tabla de Desempeño Comparativo de la Instancia:
+   Config     | Sol. Inicial  | Mejor Z    | Promedio Z | Desv. Std | Tiempo Prom
+   ---------------------------------------------------------------------------------
+   Config_1   | Estocastico   | 10116.00   | 8966.60    | 806.56    | 12.1250s
+   Config_2   | Estocastico   | 8027.00    | 7222.20    | 755.11    | 0.7549s
+   Config_3   | Estocastico   | 8610.00    | 7581.00    | 700.69    | 2.1378s
+   Config_4   | Determinista  | 8329.00    | 8125.40    | 166.56    | 12.7473s
+   Config_5   | Determinista  | 8248.00    | 8013.60    | 117.20    | 0.7578s
+   Config_6   | Determinista  | 8840.00    | 8280.00    | 372.46    | 2.3479s
+======================================================================================
+
+======================================================================================
+ VEREDICTO PARA LA INSTANCIA: MEDIUM2.TXT
+======================================================================================
+ Configuracion Recomendada   : Config_4 (Determinista Lento)
+ Algoritmo Solucion Inicial  : Greedy Determinista
+ Parametros Seleccionados    : T0 = 1000.0, Tf = 0.01, alpha = 0.98, Iter por Nivel = 50
+ Desempeño Estadistico       : Mejor Z = 10248.00 | Promedio Z = 9608.00 | Desv. Std = 478.79
+ Tabla de Desempeño Comparativo de la Instancia:
+   Config     | Sol. Inicial  | Mejor Z    | Promedio Z | Desv. Std | Tiempo Prom
+   ---------------------------------------------------------------------------------
+   Config_1   | Estocastico   | 9942.00    | 9350.40    | 563.95    | 15.7408s
+   Config_2   | Estocastico   | 8667.00    | 8055.20    | 716.76    | 0.9006s
+   Config_3   | Estocastico   | 8950.00    | 7901.40    | 926.34    | 2.7274s
+   Config_4   | Determinista  | 10248.00   | 9608.00    | 478.79    | 15.7528s
+   Config_5   | Determinista  | 8061.00    | 7121.80    | 620.32    | 1.0066s
+   Config_6   | Determinista  | 7872.00    | 6895.20    | 560.62    | 3.1268s
+======================================================================================
+
+======================================================================================
+ VEREDICTO PARA LA INSTANCIA: HARD.TXT
+======================================================================================
+ Configuracion Recomendada   : Config_3 (Estocastico Agresivo)
+ Algoritmo Solucion Inicial  : Greedy Estocastico
+ Parametros Seleccionados    : T0 = 100.0, Tf = 0.05, alpha = 0.85, Iter por Nivel = 100
+ Desempeño Estadistico       : Mejor Z = 7264.00 | Promedio Z = 5738.40 | Desv. Std = 967.60
+ Tabla de Desempeño Comparativo de la Instancia:
+   Config     | Sol. Inicial  | Mejor Z    | Promedio Z | Desv. Std | Tiempo Prom
+   ---------------------------------------------------------------------------------
+   Config_1   | Estocastico   | 7070.00    | 6131.60    | 575.16    | 80.8267s
+   Config_2   | Estocastico   | 6831.00    | 5881.60    | 507.16    | 5.1117s
+   Config_3   | Estocastico   | 7264.00    | 5738.40    | 967.60    | 15.2538s
+   Config_4   | Determinista  | 6444.00    | 6263.20    | 117.05    | 80.0912s
+   Config_5   | Determinista  | 6170.00    | 6170.00    | 0.00      | 5.2547s
+   Config_6   | Determinista  | 6170.00    | 6170.00    | 0.00      | 16.0539s
+======================================================================================

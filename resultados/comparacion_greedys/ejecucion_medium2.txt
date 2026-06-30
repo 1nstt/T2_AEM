@@ -1,0 +1,37 @@
+======================================================================
+REPORTE EXPERIMENTAL GREEDY - INSTANCIA: medium2.txt
+======================================================================
+
+----------------------------------------------------------------------
+1. RESULTADOS DETALLADOS: GREEDY DETERMINISTA (3 Ejecuciones)
+----------------------------------------------------------------------
+ Ejecución 1: Beneficio = 6212.00 | Costo = 25607.00 | Tiempo = 0.002024s
+ Ejecución 2: Beneficio = 6212.00 | Costo = 25607.00 | Tiempo = 0.000996s
+ Ejecución 3: Beneficio = 6212.00 | Costo = 25607.00 | Tiempo = 0.001995s
+ -> ¿Resultados consistentes e idénticos?: SÍ
+
+----------------------------------------------------------------------
+2. RESULTADOS DETALLADOS: GREEDY ESTOCÁSTICO (10 Ejecuciones)
+----------------------------------------------------------------------
+ Ejecución 01 (Semilla 01): Beneficio = 7538.00 | Costo = 25470.00 | Tiempo = 0.033880s
+ Ejecución 02 (Semilla 02): Beneficio = 5809.00 | Costo = 25495.00 | Tiempo = 0.028950s
+ Ejecución 03 (Semilla 03): Beneficio = 7981.00 | Costo = 25545.00 | Tiempo = 0.036931s
+ Ejecución 04 (Semilla 04): Beneficio = 7136.00 | Costo = 25533.00 | Tiempo = 0.032912s
+ Ejecución 05 (Semilla 05): Beneficio = 7148.00 | Costo = 25541.00 | Tiempo = 0.031887s
+ Ejecución 06 (Semilla 06): Beneficio = 6842.00 | Costo = 25630.00 | Tiempo = 0.034907s
+ Ejecución 07 (Semilla 07): Beneficio = 7444.00 | Costo = 25540.00 | Tiempo = 0.033909s
+ Ejecución 08 (Semilla 08): Beneficio = 7894.00 | Costo = 25612.00 | Tiempo = 0.037929s
+ Ejecución 09 (Semilla 09): Beneficio = 7308.00 | Costo = 25592.00 | Tiempo = 0.032882s
+ Ejecución 10 (Semilla 10): Beneficio = 7364.00 | Costo = 25616.00 | Tiempo = 0.033909s
+
+----------------------------------------------------------------------
+3. RESUMEN ESTADÍSTICO DE LA INSTANCIA
+----------------------------------------------------------------------
+ Métrica                      | Greedy Det.        | Greedy Estocástico
+ --------------------------------------------------------------------
+ Mejor Beneficio Encontrado   | 6212.00            | 7981.00           
+ Peor Beneficio Encontrado    | 6212.00            | 5809.00           
+ Promedio Beneficio (Z)       | 6212.00            | 7246.40           
+ Desviación Estándar (std)    | 0.00               | 578.99            
+ Tiempo Promedio Ejecución    | 0.001672         s | 0.033810         s
+======================================================================

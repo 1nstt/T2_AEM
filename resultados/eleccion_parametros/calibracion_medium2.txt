@@ -1,0 +1,63 @@
+==========================================================================================
+DESGLOSE DE CALIBRACIÓN COMPLETA - INSTANCIA: medium2.txt
+==========================================================================================
+
+--- Config_1 (Estocastico Lento) ---
+ Parametros: T0=1000.0, Tf=0.01, alpha=0.98, Iter=50
+ Solución Inicial: Greedy Estocastico
+   Corrida 1 (Semilla 1): Z = 9722.00 | Tiempo = 14.15797s
+   Corrida 2 (Semilla 2): Z = 8384.00 | Tiempo = 16.26794s
+   Corrida 3 (Semilla 3): Z = 9642.00 | Tiempo = 14.54846s
+   Corrida 4 (Semilla 4): Z = 9942.00 | Tiempo = 16.13308s
+   Corrida 5 (Semilla 5): Z = 9062.00 | Tiempo = 17.59675s
+ -> RESUMEN: Mejor Z = 9942.00 | Promedio Z = 9350.40 | Desv. Std = 563.95
+
+--- Config_2 (Estocastico Rapido) ---
+ Parametros: T0=500.0, Tf=0.1, alpha=0.9, Iter=20
+ Solución Inicial: Greedy Estocastico
+   Corrida 1 (Semilla 1): Z = 8584.00 | Tiempo = 0.89109s
+   Corrida 2 (Semilla 2): Z = 7264.00 | Tiempo = 0.86273s
+   Corrida 3 (Semilla 3): Z = 8664.00 | Tiempo = 0.97932s
+   Corrida 4 (Semilla 4): Z = 7097.00 | Tiempo = 0.84479s
+   Corrida 5 (Semilla 5): Z = 8667.00 | Tiempo = 0.92500s
+ -> RESUMEN: Mejor Z = 8667.00 | Promedio Z = 8055.20 | Desv. Std = 716.76
+
+--- Config_3 (Estocastico Agresivo) ---
+ Parametros: T0=100.0, Tf=0.05, alpha=0.85, Iter=100
+ Solución Inicial: Greedy Estocastico
+   Corrida 1 (Semilla 1): Z = 8950.00 | Tiempo = 2.83590s
+   Corrida 2 (Semilla 2): Z = 6462.00 | Tiempo = 2.49115s
+   Corrida 3 (Semilla 3): Z = 8195.00 | Tiempo = 3.09072s
+   Corrida 4 (Semilla 4): Z = 7233.00 | Tiempo = 2.50007s
+   Corrida 5 (Semilla 5): Z = 8667.00 | Tiempo = 2.71922s
+ -> RESUMEN: Mejor Z = 8950.00 | Promedio Z = 7901.40 | Desv. Std = 926.34
+
+--- Config_4 (Determinista Lento) ---
+ Parametros: T0=1000.0, Tf=0.01, alpha=0.98, Iter=50
+ Solución Inicial: Greedy Determinista
+   Corrida 1 (Semilla 1): Z = 10248.00 | Tiempo = 17.60003s
+   Corrida 2 (Semilla 2): Z = 9274.00 | Tiempo = 15.50310s
+   Corrida 3 (Semilla 3): Z = 9470.00 | Tiempo = 15.87176s
+   Corrida 4 (Semilla 4): Z = 8980.00 | Tiempo = 15.44897s
+   Corrida 5 (Semilla 5): Z = 10068.00 | Tiempo = 14.33997s
+ -> RESUMEN: Mejor Z = 10248.00 | Promedio Z = 9608.00 | Desv. Std = 478.79
+
+--- Config_5 (Determinista Rapido) ---
+ Parametros: T0=500.0, Tf=0.1, alpha=0.9, Iter=20
+ Solución Inicial: Greedy Determinista
+   Corrida 1 (Semilla 1): Z = 6656.00 | Tiempo = 1.06219s
+   Corrida 2 (Semilla 2): Z = 8061.00 | Tiempo = 0.94415s
+   Corrida 3 (Semilla 3): Z = 7281.00 | Tiempo = 1.05701s
+   Corrida 4 (Semilla 4): Z = 6258.00 | Tiempo = 0.99314s
+   Corrida 5 (Semilla 5): Z = 7353.00 | Tiempo = 0.97646s
+ -> RESUMEN: Mejor Z = 8061.00 | Promedio Z = 7121.80 | Desv. Std = 620.32
+
+--- Config_6 (Determinista Moderado) ---
+ Parametros: T0=250.0, Tf=0.05, alpha=0.95, Iter=30
+ Solución Inicial: Greedy Determinista
+   Corrida 1 (Semilla 1): Z = 6783.00 | Tiempo = 3.16828s
+   Corrida 2 (Semilla 2): Z = 7872.00 | Tiempo = 2.91596s
+   Corrida 3 (Semilla 3): Z = 6212.00 | Tiempo = 3.19100s
+   Corrida 4 (Semilla 4): Z = 7051.00 | Tiempo = 3.21764s
+   Corrida 5 (Semilla 5): Z = 6558.00 | Tiempo = 3.14091s
+ -> RESUMEN: Mejor Z = 7872.00 | Promedio Z = 6895.20 | Desv. Std = 560.62

@@ -1,0 +1,84 @@
+==============================================================================================================
+REPORTE OFICIAL DE MÉTRICAS FINALES DE SIMULATED ANNEALING (10 RÉPLICAS)
+Parámetros: T0 = 1000.0 | Tf = 0.01 | alpha = 0.98 | Iter por Nivel = 50
+==============================================================================================================
+
+==========================================================================================
+ INSTANCIA EVALUADA: EASY.TXT
+==========================================================================================
+ ENFOQUE 1: BASE DETERMINISTA (SA-Det)
+  - Mejor FO Encontrada   : 11847.00
+  - Peor FO Encontrada    : 10375.00
+  - Media de la FO        : 11161.50
+  - Desviación Estándar   : 473.88
+  - Tiempo Promedio Ejec. : 4.392630 segundos
+  - Iteraciones Totales   : 28500 por corrida
+ -----------------------------------------------------------------------------------------
+ ENFOQUE 2: BASE ESTOCÁSTICA (SA-Est)
+  - Mejor FO Encontrada   : 12181.00
+  - Peor FO Encontrada    : 10418.00
+  - Media de la FO        : 11386.70
+  - Desviación Estándar   : 467.19
+  - Tiempo Promedio Ejec. : 4.417993 segundos
+  - Iteraciones Totales   : 28500 por corrida
+==========================================================================================
+
+==========================================================================================
+ INSTANCIA EVALUADA: MEDIUM1.TXT
+==========================================================================================
+ ENFOQUE 1: BASE DETERMINISTA (SA-Det)
+  - Mejor FO Encontrada   : 9284.00
+  - Peor FO Encontrada    : 7955.00
+  - Media de la FO        : 8372.00
+  - Desviación Estándar   : 380.37
+  - Tiempo Promedio Ejec. : 12.277369 segundos
+  - Iteraciones Totales   : 28500 por corrida
+ -----------------------------------------------------------------------------------------
+ ENFOQUE 2: BASE ESTOCÁSTICA (SA-Est)
+  - Mejor FO Encontrada   : 10608.00
+  - Peor FO Encontrada    : 7752.00
+  - Media de la FO        : 9041.40
+  - Desviación Estándar   : 816.46
+  - Tiempo Promedio Ejec. : 12.064275 segundos
+  - Iteraciones Totales   : 28500 por corrida
+==========================================================================================
+
+==========================================================================================
+ INSTANCIA EVALUADA: MEDIUM2.TXT
+==========================================================================================
+ ENFOQUE 1: BASE DETERMINISTA (SA-Det)
+  - Mejor FO Encontrada   : 10876.00
+  - Peor FO Encontrada    : 7793.00
+  - Media de la FO        : 9635.00
+  - Desviación Estándar   : 889.22
+  - Tiempo Promedio Ejec. : 16.151153 segundos
+  - Iteraciones Totales   : 28500 por corrida
+ -----------------------------------------------------------------------------------------
+ ENFOQUE 2: BASE ESTOCÁSTICA (SA-Est)
+  - Mejor FO Encontrada   : 9942.00
+  - Peor FO Encontrada    : 7536.00
+  - Media de la FO        : 8873.90
+  - Desviación Estándar   : 800.98
+  - Tiempo Promedio Ejec. : 16.030394 segundos
+  - Iteraciones Totales   : 28500 por corrida
+==========================================================================================
+
+==========================================================================================
+ INSTANCIA EVALUADA: HARD.TXT
+==========================================================================================
+ ENFOQUE 1: BASE DETERMINISTA (SA-Det)
+  - Mejor FO Encontrada   : 7502.00
+  - Peor FO Encontrada    : 6170.00
+  - Media de la FO        : 6521.50
+  - Desviación Estándar   : 484.68
+  - Tiempo Promedio Ejec. : 80.212007 segundos
+  - Iteraciones Totales   : 28500 por corrida
+ -----------------------------------------------------------------------------------------
+ ENFOQUE 2: BASE ESTOCÁSTICA (SA-Est)
+  - Mejor FO Encontrada   : 7075.00
+  - Peor FO Encontrada    : 5482.00
+  - Media de la FO        : 6207.50
+  - Desviación Estándar   : 563.60
+  - Tiempo Promedio Ejec. : 84.641209 segundos
+  - Iteraciones Totales   : 28500 por corrida
+==========================================================================================
